@@ -1,6 +1,6 @@
 {
   "name": "dsh-dock-slim",
-  "version": "0.2.0-alpha.1",
+  "version": "0.2.0-alpha.2",
   "description": "Shrink the Timeline dock to a thin line until hover or keyboard focus. Hide completed plans.",
   "type": "module",
   "exports": {
@@ -14,6 +14,7 @@
     "client.js",
     "cordis.patch.yml",
     "README.md",
+    "INSTALL.md",
     "icon.svg",
     "locale/*.json",
     "docs",
@@ -39,7 +40,7 @@
     "timeline"
   ],
   "engines": {
-    "dsh": "^0.3.0-rc.2"
+    "dsh": "^0.3.0-alpha.1"
   },
   "scripts": {
     "test": "node test.cjs"
