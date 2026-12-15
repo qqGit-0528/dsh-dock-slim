@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Dock Slim · 精简进度条",
+    "description": "未完成计划只显示细线。悬停或键盘聚焦展开，触屏轻点打开任务树。完成后隐藏，草稿保留原样。需要 Web 版 Timeline。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
