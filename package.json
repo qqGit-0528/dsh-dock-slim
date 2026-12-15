@@ -1,6 +1,12 @@
 {
   "name": "dsh-dock-slim",
   "version": "0.2.0-alpha.2",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qqGit-0528/dsh-dock-slim.git"
+  },
+  "homepage": "https://github.com/qqGit-0528/dsh-dock-slim#readme",
+  "bugs": "https://github.com/qqGit-0528/dsh-dock-slim/issues",
   "description": "Shrink the Timeline dock to a thin line until hover or keyboard focus. Hide completed plans.",
   "type": "module",
   "exports": {

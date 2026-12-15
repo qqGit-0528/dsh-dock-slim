@@ -8,12 +8,22 @@
 
 上图为 Chromium 使用官方 Timeline 样式和示例任务渲染的对照图，并非实际会话截图。
 
+## 从 npm 安装（Windows 桌面端 / Web）
+
+在当前 DSH 窗口打开「插件 → 添加插件」，选择 npm 安装，粘贴完整的包名和版本：
+
+```text
+dsh-dock-slim@0.2.0-alpha.2
+```
+
+这是 [npm 预发布版](https://www.npmjs.com/package/dsh-dock-slim/v/0.2.0-alpha.2)，请保留版本后缀。若界面不接受带版本的包名，使用下方的一句话安装。已从本地安装的用户不必重复安装。
+
 ## 一句话安装
 
 在要安装插件的 DSH 窗口里，把下面这句话发给 Agent：
 
 ```text
-请先检查当前 DSH 版本，若为 0.2.x、不满足 ^0.3.0-alpha.1 或版本未知，停止并说明原因；否则按 https://github.com/qqGit-0528/dsh-dock-slim/blob/main/INSTALL.md 在当前配置安装 Dock Slim 并验证。
+请先检查当前 DSH 版本，若不满足 ^0.3.0-alpha.1 或版本未知，停止并说明原因；否则按 https://github.com/qqGit-0528/dsh-dock-slim/blob/main/INSTALL.md 从 npm 安装 dsh-dock-slim@0.2.0-alpha.2 到当前配置并验证。
 ```
 
 安装会影响当前配置下的所有会话。按提示确认权限即可，无需先安装 npm 或 Git。
@@ -24,19 +34,17 @@
 - 触屏轻点进度线即可切换任务树。支持粗指针的设备留出至少 44 px 高的点击区，桌面鼠标默认 24 px。
 - 带删除按钮的草稿保留原栏。完成依据是官方 `data-status=done`，不是四舍五入后的百分比。
 
-## Windows 桌面端安装
+## Windows 桌面端注意事项
 
-1. 在桌面应用内确认版本符合上面的要求。推荐直接用「一句话安装」。若想自己下载，点 [下载源码 ZIP](https://github.com/qqGit-0528/dsh-dock-slim/archive/refs/heads/main.zip)，解压到准备长期保留的目录。
-2. 在「插件 → 添加插件」中，如果有本地目录入口，选择直接包含 `package.json` 和 `cordis.patch.yml` 的文件夹，不要选 ZIP 或外层文件夹。**如果只能输入 npm 包名**，把解压目录的完整路径发给桌面端 Agent，请它按 [安装指南](INSTALL.md) 从本地安装。不要用 WSL 的 Web 命令代替。
-3. 按安装结果提示操作，需要重启时先保存工作，再完全退出并重新打开桌面应用。找一个有未完成计划的会话，悬停输入框上方的细线，应恢复标题和百分比。上方另一个「任务」统计栏不属于本插件。
+- 直接在桌面应用内安装，不要用 WSL 的 Web 命令代替。若需重启，先保存工作，再完全退出并重新打开应用。
+- 找一个有未完成计划的会话，悬停输入框上方的细线，应恢复标题和百分比。上方独立的「任务」统计栏不属于本插件。
 
 ## Web 命令行安装与移除
 
-在运行 Web 的环境里打开解压后的源码目录，确保有 npm 和 DSH CLI。以下适用于 PowerShell、Linux 和 macOS；将 `web` 替换为实际配置名。已有同名插件时请勿重复安装。
+在运行 DSH Web 的环境里执行以下命令，将 `web` 替换为实际配置名。无需下载源码。
 
 ```powershell
-npm pack --ignore-scripts
-dsh plugin --profile web add ./dsh-dock-slim-0.2.0-alpha.2.tgz
+dsh plugin --profile web add dsh-dock-slim@0.2.0-alpha.2
 ```
 
 按提示重启 Web 并刷新页面。两端均可在插件管理中停用或移除。仅 Web 命令行移除：
